@@ -6,7 +6,6 @@ First off, thank you for considering contributing to MSXHub. It's people like yo
 
 You don't need to know programming to contribute to this project. There are many different ways:
 * Reporting a bug
-* Discussing the current state of the code
 * Submitting a fix
 * Proposing new features
 
@@ -37,3 +36,7 @@ Please write the bug report with as many detail as possible. Make sure to includ
 * What you expected would happen
 * What actually happens
 * Notes (possibly including why you think this might be happening, or stuff you tried that didn't work)
+
+## How to suggest a new feature
+
+Use [GitHub Issues](https://github.com/fr3nd/msxhub/issues) and tag your issue with the label "enhancement".
