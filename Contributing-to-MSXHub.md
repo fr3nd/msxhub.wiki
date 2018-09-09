@@ -7,6 +7,7 @@ First off, thank you for considering contributing to MSXHub.
 You don't need to know programming to contribute to this project. There are many different ways:
 
 * Reporting a bug
+* Creating a new package
 * Submitting a fix
 * Proposing new features
 
