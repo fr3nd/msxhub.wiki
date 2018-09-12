@@ -19,7 +19,7 @@ A MSXHub package is just a [YAML](http://yaml.org/) file. Creating new packages 
 2. Create a new YAML file in the [packages/](https://github.com/fr3nd/msxhub-packages/tree/master/packages) directory.
 3. Create a [pull request](https://help.github.com/articles/creating-a-pull-request/).
 
-Once the Pull request has been approved, it will be automatically available on the next day.
+Once the pull request has been approved, it will be automatically available on the next day.
 
 ## How to report a bug
 
