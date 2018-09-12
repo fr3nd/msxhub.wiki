@@ -6,7 +6,7 @@
 
 ## Install MSXHub in your MSX
 
-### Directly from your MSX
+#### Directly from your MSX
 
 If your MSX is configured and connected to the internet, just type these commands to get started:
 
@@ -14,7 +14,7 @@ If your MSX is configured and connected to the internet, just type these command
     cd A:\HUB
     hget http://msxhub.com/hub.com
 
-### From a PC
+#### From a PC
 
 Just download the latest [hub.com](https://msxhub.com/hub.com) release to your PC and copy it to `A:\HUB` in your MSX
 
