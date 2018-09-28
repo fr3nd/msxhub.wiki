@@ -21,6 +21,8 @@ A MSXHub package is just a [YAML](http://yaml.org/) file. Creating new packages 
 
 Once the pull request has been approved, it will be automatically available on the next day.
 
+More information about creating packages can be found in the [msxhub-packages](https://github.com/fr3nd/msxhub-packages) GitHub repository. 
+
 ## How to report a bug
 
 We use [GitHub Issues](https://github.com/fr3nd/msxhub/issues) to track public bugs. Report a bug by opening a new issue.
