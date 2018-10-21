@@ -21,6 +21,8 @@ A MSXHub package is just a [YAML](http://yaml.org/) file. Creating new packages 
 
 Once the pull request has been approved, it will be automatically available on the next day.
 
+To generate the YAML file, the [Package Builder tool](http://msxhub.com/pkgbuilder) can be used.
+
 More information about creating packages can be found in the [msxhub-packages](https://github.com/fr3nd/msxhub-packages) GitHub repository. 
 
 ## How to report a bug
